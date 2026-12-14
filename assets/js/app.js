@@ -166,7 +166,7 @@
     if (!lb || lb.hidden) return;
     lb.classList.remove('is-open');
     document.body.style.overflow = '';
-    window.setTimeout(function () { lb.hidden = true; lbImg.src = ''; }, 320);
+    window.setTimeout(function () { lb.hidden = true; lbImg.removeAttribute('src'); }, 320);
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
   items.forEach(function (btn, i) {
