@@ -82,6 +82,13 @@ bdi{unicode-bidi:isolate}
   opacity:0;transform:translateY(14px);
   animation:introIn .7s var(--ease-2) .05s forwards;
 }
+.intro-en{
+  font-family:'Display','Cairo',sans-serif;font-weight:700;
+  font-size:clamp(9.5px,1.5vw,12px);letter-spacing:.34em;text-transform:uppercase;
+  color:rgba(247,242,232,.5);margin-top:-8px;
+  opacity:0;transform:translateY(10px);
+  animation:introIn .7s var(--ease-2) .2s forwards;
+}
 .intro-line{display:block;width:min(210px,46vw);height:2px;background:rgba(247,242,232,.12);overflow:hidden;border-radius:2px}
 .intro-line i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold-3),var(--gold-2));animation:introBar .85s var(--ease) .12s forwards}
 @keyframes introIn{to{opacity:1;transform:none}}
